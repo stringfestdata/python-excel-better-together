@@ -1,0 +1,30 @@
+PYTHON IN EXCEL: BETTER TOGETHER WITH NATIVE EXCEL FEATURES
+George Mount  /  Stringfest Analytics  /  January 28, 2027
+
+Extract the whole ZIP. Keep its files together.
+
+1. Open Learner-notes.pdf to follow the exercises and type your answers.
+   Open Demo.html in a browser for code you can copy and charts you can change.
+
+2. To build along, use a copy of Starter.xlsx in Excel for Microsoft 365
+   on Windows with internet access and Formulas > Insert Python available.
+   Import sales.csv through Power Query. Name the connection SalesFeed.
+   Follow the four blocks in Demo.html or Code.txt in order.
+   The data are fictional. Each row is one store's sales for one day.
+
+3. To explore without Excel, open the Moving average and Store report tabs
+   in Demo.html. Change the days and the measure. The charts work offline.
+   You can do the last exercise with or without Copilot.
+
+4. To check your work, open Solution.xlsx. Its SalesFeed query reads
+   the Snapshot table on Source, so the workbook can move with you.
+   Look for 112 rows and $115,175 on Bridge. Try 14 in Trend!B6.
+   On Report, switch C5 from Total sales to Median day. Who leads now?
+
+If the Copy button selects the text, press Ctrl+C. If Python is unavailable,
+use the charts in Demo.html and the reference values in Learner-notes.pdf.
+
+Keep learning with Python in Excel for Data Analytics by George Mount.
+Chapter 10 covers Power Query, moving averages and dynamic measures.
+Chapter 11 takes the Copilot review further. Find a paperback or ebook at
+https://stringfestanalytics.com/pyxlda/
